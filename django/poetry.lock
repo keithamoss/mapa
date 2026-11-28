@@ -37,14 +37,14 @@ tests-no-zope = ["attrs[tests-mypy]", "cloudpickle ; platform_python_implementat
 
 [[package]]
 name = "aws-lambda-powertools"
-version = "3.40.0"
+version = "3.41.0"
 description = "Powertools for AWS Lambda (Python) is a developer toolkit to implement Serverless best practices and increase developer velocity."
 optional = false
 python-versions = "<4.0.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "aws_lambda_powertools-3.40.0-py3-none-any.whl", hash = "sha256:0d701a323d406ac029071d81724b9c8f711a2cb7f4be05cb946acab49401159b"},
-    {file = "aws_lambda_powertools-3.40.0.tar.gz", hash = "sha256:ed51652dd5b38dc0943e76c4663997c709fe7bceef809d48c49ed7c902bfb47e"},
+    {file = "aws_lambda_powertools-3.41.0-py3-none-any.whl", hash = "sha256:1a3a2cef8a7e6e4d460d48a2ed16ae9b0b12bd574697f23d03d14119951d8deb"},
+    {file = "aws_lambda_powertools-3.41.0.tar.gz", hash = "sha256:d3b899f851eae0e31100d8586a4d232b845e0d9319311ae33e766c77c17952ff"},
 ]
 
 [package.dependencies]
@@ -53,6 +53,7 @@ typing-extensions = ">=4.11.0,<5.0.0"
 
 [package.extras]
 all = ["aws-encryption-sdk (>=4.0.5,<5.0.0)", "aws-xray-sdk (>=2.8.0,<3.0.0)", "cryptography (>=50.0.1,<51.0.0)", "fastjsonschema (>=2.14.5,<3.0.0)", "jsonpath-ng (>=1.6.0,<2.0.0)", "pydantic (>=2.4.0,<3.0.0)", "pydantic-settings (>=2.6.1,<3.0.0)", "pyjwt (>=2.14.0,<3.0.0)", "urllib3 (>=2.7.0,<3.0.0)"]
+auth-sigv4a = ["awscrt (>=0.23.0,<1.0.0)"]
 aws-sdk = ["boto3 (>=1.34.32,<2.0.0)"]
 datadog = ["datadog-lambda (>=8.114.0,<9.0.0)"]
 datamasking = ["aws-encryption-sdk (>=4.0.5,<5.0.0)", "jsonpath-ng (>=1.6.0,<2.0.0)"]
@@ -1696,4 +1697,4 @@ testing = ["coverage (>=5.0.3)", "zope.event", "zope.testing"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "f53e527d52d93d204bc9e552a9cd6e236f3188ccf3af5c2d50d8cc56f1faa54b"
+content-hash = "9fb14aefb9604df3854c8b83345d26ede23cd7ab7ed301e1a413eebb2ce7736c"
