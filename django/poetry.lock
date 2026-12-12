@@ -652,14 +652,14 @@ grpcio-gcp = ["grpcio-gcp (>=0.2.2,<1.0.0)"]
 
 [[package]]
 name = "google-api-python-client"
-version = "2.202.0"
+version = "2.204.0"
 description = "Google API Client Library for Python"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "google_api_python_client-2.202.0-py3-none-any.whl", hash = "sha256:aaa90064c9bb642ff1d065b22ca8958a2cb6e345909cefe70d0e5452fc50e08b"},
-    {file = "google_api_python_client-2.202.0.tar.gz", hash = "sha256:ae126c8e91f43c331e23dbd83bc4a8075699dd48089cebc7295f6ab2f5850fc5"},
+    {file = "google_api_python_client-2.204.0-py3-none-any.whl", hash = "sha256:761695192bc44ae7709cfe81fe198ffb586183419357d44488a16d735cd3f3da"},
+    {file = "google_api_python_client-2.204.0.tar.gz", hash = "sha256:383e30162a18d39854ef119163b624cf31ae40473842ccc5baed2375c67abafd"},
 ]
 
 [package.dependencies]
@@ -1697,4 +1697,4 @@ testing = ["coverage (>=5.0.3)", "zope.event", "zope.testing"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "9fb14aefb9604df3854c8b83345d26ede23cd7ab7ed301e1a413eebb2ce7736c"
+content-hash = "70480eff653305f03e671ffd8c8b29629343c33713fd0c56cd32d414e38b5ee7"
